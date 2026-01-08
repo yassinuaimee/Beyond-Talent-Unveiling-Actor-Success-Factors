@@ -1,6 +1,6 @@
 ﻿# Beyond Talent: Unveiling the Hidden Factors Behind an Actor's Success
 
-Data Story : https://epfl-ada.github.io/ada-2024-project-arabsdatascientists2024/
+Data Story :[ https://epfl-ada.github.io/ada-2024-project-arabsdatascientists2024/](https://epfl-ada.github.io/Beyond-Talent-Unveiling-Actor-Success-Factors/)
 
 ## Abstract
 
@@ -89,3 +89,4 @@ Finally, we turned our attention to the top-performing actors—those with score
 
 ## Limits
 - **Physical features** : We have done an analysis to identify the physical attributes that would propel an actor to the top of the rankings. To do so, we used celebA dataset, however it had attributes for only 4% of our data. Thus, we did a subset analysis but we know that this doesn't represent the result we could have obtained with a larger dataset.
+
